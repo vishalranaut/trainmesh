@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trainmesh"
+version = "0.1.0"
+description = "Fault-tolerant distributed ML training coordinator with deterministic sharding and barrier checkpoints."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+trainmesh = "trainmesh.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

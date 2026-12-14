@@ -1,0 +1,4 @@
+services:
+  trainmesh:
+    build: .
+    command: ["demo"]
